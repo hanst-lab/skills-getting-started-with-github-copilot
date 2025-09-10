@@ -52,6 +52,18 @@ activities = {
         "max_participants": 15,
         "participants": []
     },
+    "Swimming Team": {
+        "description": "Train and compete in swimming meets",
+        "schedule": "Tuesdays, 5:00 PM - 6:30 PM",
+        "max_participants": 20,
+        "participants": []
+    },
+    "Track and Field": {
+        "description": "Participate in running, jumping, and throwing events",
+        "schedule": "Thursdays, 4:00 PM - 5:30 PM",
+        "max_participants": 25,
+        "participants": []
+    },
     # Artistic activities
     "Art Workshop": {
         "description": "Explore painting, drawing, and sculpture techniques",
@@ -63,6 +75,18 @@ activities = {
         "description": "Act, direct, and produce school plays and performances",
         "schedule": "Fridays, 4:00 PM - 6:00 PM",
         "max_participants": 25,
+        "participants": []
+    },
+    "Photography Club": {
+        "description": "Learn photography skills and participate in photo exhibitions",
+        "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
+        "max_participants": 12,
+        "participants": []
+    },
+    "Music Ensemble": {
+        "description": "Join the school band or orchestra and perform at events",
+        "schedule": "Mondays, 4:00 PM - 5:30 PM",
+        "max_participants": 20,
         "participants": []
     },
     # Intellectual activities
